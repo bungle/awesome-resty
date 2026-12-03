@@ -273,6 +273,7 @@ Core Libraries are bundled in OpenResty package, and you don't need to separatel
 * [lua-resty-grpc-gateway](https://github.com/ysugimoto/lua-resty-grpc-gateway) — Provides request transformation between REST <-> gRPC with Openresty
 * [Slardar](https://github.com/upyun/slardar) - Updating your upstream list and run lua scripts without reloading Nginx
 * [tl-ops-manage](https://github.com/iamtsm/tl-ops-manage) - Framework for service management based on openresty
+* [Corvus](https://github.com/corvus-gateway/corvus) — Self-hosted reverse proxy with a built-in WAF, automatic IP bans, rate limits and a waiting room, with a Go control plane and a web console
 
 #### Templating
 

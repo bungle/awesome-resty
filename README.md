@@ -225,6 +225,7 @@ Core Libraries are bundled in OpenResty package, and you don't need to separatel
 * [Octopus](https://github.com/cyberz-eu/octopus) — The Lua Web Platform
 * [vicky](https://github.com/RocksonZeta/vicky) — A restful framework for openresty,inspired by expressjs and koa.
 * [fasty](https://github.com/solisoft/fasty) - A CMS based on openresty, arangoDB, lapis & riotjs
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 #### Web Development Essentials
 
